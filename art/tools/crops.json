@@ -1,0 +1,333 @@
+{
+  "flash_sensenova_v2": {
+    "key": "flash_sensenova_v2",
+    "name": "SenseNova",
+    "width": 1024,
+    "height": 1536,
+    "voxel": "flash_sensenova_v2",
+    "box": [
+      322,
+      41,
+      671,
+      390
+    ],
+    "intro_crop": [
+      182,
+      46,
+      842,
+      1505
+    ]
+  },
+  "flash_deepseek_v2": {
+    "key": "flash_deepseek_v2",
+    "name": "DeepSeek",
+    "width": 1024,
+    "height": 1536,
+    "voxel": "flash_deepseek_v2",
+    "expression": "expressions/flash_deepseek_v2/standing/03_得意.png",
+    "box": [
+      405,
+      25,
+      753,
+      373
+    ],
+    "intro_crop": [
+      120,
+      30,
+      903,
+      1498
+    ]
+  },
+  "flash_doubao_v2": {
+    "key": "flash_doubao_v2",
+    "name": "Coze",
+    "width": 1024,
+    "height": 1536,
+    "voxel": "flash_doubao_v2",
+    "box": [
+      367,
+      20,
+      651,
+      304
+    ],
+    "intro_crop": [
+      300,
+      29,
+      698,
+      1500
+    ]
+  },
+  "flash_qwen_v2": {
+    "key": "flash_qwen_v2",
+    "name": "Qwen",
+    "width": 1024,
+    "height": 1536,
+    "voxel": "flash_qwen_v2",
+    "box": [
+      335,
+      67,
+      661,
+      393
+    ],
+    "intro_crop": [
+      221,
+      31,
+      803,
+      1505
+    ]
+  },
+  "flash_glm_v2": {
+    "key": "flash_glm_v2",
+    "name": "GLM",
+    "width": 1024,
+    "height": 1536,
+    "voxel": "flash_glm_v2",
+    "box": [
+      350,
+      69,
+      680,
+      399
+    ],
+    "intro_crop": [
+      275,
+      30,
+      752,
+      1492
+    ]
+  },
+  "flash_ernie_v2": {
+    "key": "flash_ernie_v2",
+    "name": "ERNIE",
+    "width": 1024,
+    "height": 1536,
+    "voxel": "flash_ernie_v2",
+    "box": [
+      373,
+      51,
+      677,
+      355
+    ],
+    "intro_crop": [
+      260,
+      37,
+      825,
+      1497
+    ]
+  },
+  "flash_minimax_v2": {
+    "key": "flash_minimax_v2",
+    "name": "MiniMax",
+    "width": 1024,
+    "height": 1536,
+    "voxel": "flash_minimax_v2",
+    "box": [
+      355,
+      54,
+      678,
+      377
+    ],
+    "intro_crop": [
+      201,
+      31,
+      912,
+      1504
+    ]
+  },
+  "flash_hy4_v2": {
+    "key": "flash_hy4_v2",
+    "name": "HY41",
+    "width": 1024,
+    "height": 1536,
+    "voxel": "flash_hy4_v2",
+    "box": [
+      334,
+      44,
+      645,
+      355
+    ],
+    "intro_crop": [
+      196,
+      37,
+      831,
+      1494
+    ]
+  },
+  "flash_ling_v2": {
+    "key": "flash_ling_v2",
+    "name": "Ling",
+    "width": 1024,
+    "height": 1536,
+    "voxel": "flash_ling_v2",
+    "box": [
+      357,
+      47,
+      680,
+      370
+    ],
+    "intro_crop": [
+      243,
+      44,
+      861,
+      1489
+    ]
+  },
+  "flash_mimo_v2": {
+    "key": "flash_mimo_v2",
+    "name": "MiMo",
+    "width": 1024,
+    "height": 1536,
+    "voxel": "flash_mimo_v2",
+    "box": [
+      333,
+      68,
+      685,
+      420
+    ],
+    "intro_crop": [
+      195,
+      42,
+      863,
+      1487
+    ]
+  },
+  "flash_longcat_v2": {
+    "key": "flash_longcat_v2",
+    "name": "LongCat",
+    "width": 832,
+    "height": 1248,
+    "voxel": "flash_longcat_v2",
+    "box": [
+      219,
+      15,
+      563,
+      359
+    ],
+    "intro_crop": [
+      94,
+      26,
+      727,
+      1224
+    ]
+  },
+  "flash_step_v2": {
+    "key": "flash_step_v2",
+    "name": "Step",
+    "width": 832,
+    "height": 1248,
+    "voxel": "flash_step_v2",
+    "box": [
+      177,
+      71,
+      475,
+      369
+    ],
+    "intro_crop": [
+      53,
+      56,
+      776,
+      1171
+    ]
+  },
+  "flash_kimi_v2": {
+    "key": "flash_kimi_v2",
+    "name": "Kimi",
+    "width": 1024,
+    "height": 1536,
+    "voxel": "flash_kimi_v2",
+    "box": [
+      345,
+      38,
+      666,
+      359
+    ],
+    "intro_crop": [
+      156,
+      31,
+      868,
+      1505
+    ]
+  },
+  "flash_sage_v2": {
+    "key": "flash_sage_v2",
+    "name": "Sage",
+    "width": 1024,
+    "height": 1536,
+    "voxel": "flash_sage_v2",
+    "box": [
+      362,
+      43,
+      708,
+      389
+    ],
+    "intro_crop": [
+      205,
+      31,
+      818,
+      1505
+    ]
+  },
+  "flash_astra_v2": {
+    "key": "flash_astra_v2",
+    "name": "Astra",
+    "width": 1344,
+    "height": 756,
+    "voxel": "flash_astra_v2",
+    "box": [
+      578,
+      -3,
+      767,
+      186
+    ]
+  },
+  "flash_sol_v2": {
+    "key": "flash_sol_v2",
+    "name": "Sol",
+    "width": 1344,
+    "height": 756,
+    "voxel": "flash_sol_v2",
+    "box": [
+      547,
+      6,
+      785,
+      244
+    ]
+  },
+  "flash_terra_v2": {
+    "key": "flash_terra_v2",
+    "name": "Terra",
+    "width": 832,
+    "height": 1248,
+    "voxel": "flash_terra_v2",
+    "box": [
+      238,
+      49,
+      576,
+      387
+    ]
+  },
+  "gemini": {
+    "key": "gemini",
+    "name": "Gemini",
+    "width": 832,
+    "height": 1248,
+    "voxel": "gemini",
+    "box": [
+      242,
+      43,
+      607,
+      408
+    ]
+  },
+  "haiku": {
+    "key": "haiku",
+    "name": "Claude",
+    "width": 1344,
+    "height": 756,
+    "box": [
+      546,
+      -2,
+      774,
+      226
+    ]
+  }
+}

@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>对局回放 · Flash Snake</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#eff4f3;color:#153f3b;font:14px/1.5 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1160px;margin:auto;padding:16px}
+header,nav,.label,.team{display:flex;align-items:center;gap:10px}
+header,.label{justify-content:space-between}
+header{margin-bottom:12px;flex-wrap:wrap}
+h1{font-size:20px;margin:0}
+#meta,small,.label{color:#53706b;overflow-wrap:anywhere}
+section{display:grid;grid-template-columns:minmax(0,1fr) 292px;gap:14px;align-items:start}
+article,aside,details{background:white;border:1px solid #d7e4e1;border-radius:14px;overflow:hidden}
+canvas{display:block;width:100%;height:clamp(320px,calc(100dvh - 180px),756px);object-fit:contain;background:radial-gradient(ellipse,#d6eeea,#a5d6d3)}
+footer,aside,details{padding:14px}
+input{display:block;width:100%;margin:0 0 12px;accent-color:#087668;cursor:pointer}
+button,select{font:inherit;color:inherit;background:#f0f5f4;border:1px solid transparent;border-radius:8px;padding:6px 10px;cursor:pointer}
+button:hover,select:hover,.team[aria-pressed=true]{border-color:#198a79}
+#play{background:#075d54;color:white;min-width:66px}
+#step{margin-left:auto;font-weight:600}
+.label{font-size:13px;padding:0 4px 4px}
+.team{width:100%;margin-top:7px;text-align:left;padding:9px;min-height:60px}
+.team i{flex:none;width:11px;height:11px;border-radius:50%}
+.team span{min-width:0;flex:1}
+bdi,small{display:block}
+bdi{font-weight:600;white-space:pre-wrap;overflow-wrap:anywhere}
+.team strong{font-size:22px}
+.out{color:#667773;background:#f7f9f9}
+.hint{margin:14px 4px 0}
+details{margin-top:14px;color:#993b20;overflow-wrap:anywhere}
+summary{cursor:pointer}
+pre{white-space:pre-wrap}
+@media(max-width:800px){section{grid-template-columns:100%}canvas{height:auto}#roster{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:6px}nav{gap:5px;flex-wrap:wrap}main{padding:8px}footer,aside{padding:9px}button,select{padding:5px 7px}.team{gap:6px;padding:6px}}
+</style>
+<main>
+  <header><h1>对局回放</h1><span id="meta"></span></header>
+  <section>
+    <article>
+      <canvas id="arena" width="1200" height="1100" aria-label="对局场地"></canvas>
+      <footer>
+        <input type="range" min="0" value="0" id="seek" aria-label="回放进度">
+        <nav>
+          <button id="play">播放</button>
+          <button id="prev" aria-label="上一步" title="上一步">←</button>
+          <button id="next" aria-label="下一步" title="下一步">→</button>
+          <select id="speed" aria-label="播放速度"><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select>
+          <span id="step"></span>
+        </nav>
+      </footer>
+    </article>
+    <aside>
+      <div class="label"><span id="alive"></span><span>当前人数</span></div>
+      <div id="roster"></div>
+      <small class="hint">点击队伍聚焦，再次点击取消。<br>空格播放或暂停，← → 逐步查看。</small>
+    </aside>
+  </section>
+  <details id="errors" hidden><summary></summary><pre></pre></details>
+</main>
+<script type="application/json" id="data">/*DATA*/</script>
+<script>
+window.MATCHES = JSON.parse(document.getElementById('data').textContent);
+/*DRAW*/
+</script>
+<script>
+(() => {
+  'use strict';
+  const $ = id => document.getElementById(id);
+  const {frames,names,seed,faults=[]} = window.MATCHES[0];
+  const colors = ['#ff6055','#4285ff','#a46aff','#14b888','#f4a21c','#f164af','#0caccf','#849529'];
+  const last = frames.length-1, ctx = $('arena').getContext('2d');
+  $('meta').textContent = `${frames[0].island}　·　${names.length} 队　·　种子 ${seed}`;
+  $('seek').max = last;
+  if (faults.length) {
+    $('errors').hidden = false;
+    $('errors').querySelector('summary').textContent = `本局异常（${faults.length}）`;
+    $('errors').querySelector('pre').textContent = faults.join('\n');
+  }
+
+  let focus = -1, position = 0, shown = -1, playing = false, stamp = 0, clock = 0;
+  const teams = names.map((name,id) => {
+    const row = document.createElement('button');
+    row.className = 'team';
+    row.innerHTML = '<i></i><span><bdi></bdi><small></small></span><strong></strong>';
+    row.querySelector('i').style.backgroundColor = colors[id];
+    row.querySelector('bdi').textContent = name;
+    row.setAttribute('aria-pressed','false');
+    row.onclick = () => {
+      focus = focus === id ? -1 : id;
+      teams.forEach((team,i) => team.row.setAttribute('aria-pressed',String(i === focus)));
+      paint();
+    };
+    $('roster').append(row);
+    return {row,info:row.querySelector('small'),count:row.querySelector('strong')};
+  });
+
+  function update(i) {
+    const {players,turn,done} = frames[i];
+    $('seek').value = i;
+    $('step').textContent = `第 ${turn} / ${frames[last].turn} 步`;
+    $('alive').textContent = `在场 ${players.filter(p=>p.alive).length} / ${names.length} 队`;
+    const score = p => p.alive ? p.body.length : p.death;
+    for (const p of players) {
+      const {row,info,count} = teams[p.id];
+      const n = p.alive ? p.body.length : 0;
+      if (shown >= 0 && Number(count.textContent) !== n && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        count.animate([{transform:'scale(1)'},{transform:'translateY(-4px) scale(1.25)'},{transform:'scale(1)'}],220);
+      }
+      count.textContent = n;
+      row.classList.toggle('out',!p.alive);
+      let status = p.alive ? `体力 ${p.hp}` : `第 ${p.death} 步出局`;
+      if (done) {
+        const better = players.filter(q => q.alive === p.alive ? score(q)>score(p) : q.alive).length;
+        const tied = players.filter(q => q!==p && q.alive===p.alive && score(q)===score(p)).length;
+        status = `${tied?'并列':''}第 ${1+better+tied/2} 名`;
+      }
+      info.textContent = `${status} · 击杀 ${p.kills}`;
+    }
+    shown = i;
+  }
+  function paint() {
+    const i = Math.floor(position);
+    if (shown !== i) update(i);
+    window.drawArena(ctx,frames[i],frames[i+1],position-i,clock,focus);
+  }
+  function pause() {
+    playing = false;
+    $('play').textContent = position === last ? '重播' : '播放';
+  }
+  function seek(i) {
+    position = Math.max(0,Math.min(last,i));
+    pause();
+    paint();
+  }
+  function toggle() {
+    if (playing) return pause();
+    if (position === last) position = 0;
+    stamp = performance.now();
+    playing = true;
+    $('play').textContent = '暂停';
+  }
+  function tick(now) {
+    if (playing) {
+      const dt = Math.max(0,Math.min(100,now-stamp))/1000;
+      stamp = now;
+      clock += dt;
+      position = Math.min(last,position+dt*6*Number($('speed').value));
+      if (position === last) pause();
+      paint();
+    }
+    requestAnimationFrame(tick);
+  }
+  $('play').onclick = toggle;
+  $('prev').onclick = () => seek(Math.floor(position)-1);
+  $('next').onclick = () => seek(Math.floor(position)+1);
+  $('seek').oninput = e => seek(Number(e.target.value));
+  $('seek').onpointerdown = pause;
+  document.addEventListener('keydown',e => {
+    if (e.altKey || e.ctrlKey || e.metaKey || e.target === $('speed')) return;
+    if (e.key === 'ArrowLeft') $('prev').click();
+    else if (e.key === 'ArrowRight') $('next').click();
+    else if (e.code === 'Space') { if (!e.repeat) toggle(); }
+    else return;
+    e.preventDefault();
+  });
+  const cue=Number(new URLSearchParams(location.search).get('cue'));
+  if(Number.isInteger(cue)&&cue>0&&cue<=last){
+    seek(Math.max(0,cue-8));
+    const marker=document.createElement('b');marker.textContent='关键时刻 · 第 '+cue+' 步';
+    marker.style.cssText='display:block;color:#097769;background:#dff6ea;border-radius:8px;padding:7px 12px;text-align:center';
+    $('seek').parentElement.insertAdjacentElement('beforebegin',marker);
+    toggle();
+  }else paint();
+  requestAnimationFrame(tick);
+})();
+</script>
+</html>

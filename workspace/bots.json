@@ -1,0 +1,7 @@
+{
+  "rookie": "bots/rookie.exe",
+  "greedy": "bots/greedy.exe",
+  "normal": "bots/normal.exe",
+  "hard": "bots/hard.exe",
+  "elite": "bots/elite.exe"
+}

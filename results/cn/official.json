@@ -1,0 +1,618 @@
+{
+ "0": [
+  {
+   "name": "elite",
+   "games": 3480,
+   "wins": 2432,
+   "draws": 38,
+   "avgRank": 1.714080459770115,
+   "score": 488.57868994770735
+  },
+  {
+   "name": "Kimi",
+   "games": 3480,
+   "wins": 1600,
+   "draws": 40,
+   "avgRank": 1.97183908045977,
+   "score": 300.8563029742287
+  },
+  {
+   "name": "DeepSeek",
+   "games": 3480,
+   "wins": 1589,
+   "draws": 40,
+   "avgRank": 2.8625,
+   "score": 276.7952919256223
+  },
+  {
+   "name": "hard",
+   "games": 3480,
+   "wins": 1582,
+   "draws": 13,
+   "avgRank": 2.557183908045977,
+   "score": 265.5018367572837
+  },
+  {
+   "name": "LongCat",
+   "games": 3480,
+   "wins": 1133,
+   "draws": 18,
+   "avgRank": 2.7574712643678163,
+   "score": 93.75848893959231
+  },
+  {
+   "name": "Ling",
+   "games": 3480,
+   "wins": 842,
+   "draws": 28,
+   "avgRank": 2.909770114942529,
+   "score": 61.6740781685644
+  },
+  {
+   "name": "Coze",
+   "games": 3480,
+   "wins": 726,
+   "draws": 24,
+   "avgRank": 3.4597701149425286,
+   "score": 17.951123158536486
+  },
+  {
+   "name": "Qwen",
+   "games": 3480,
+   "wins": 750,
+   "draws": 14,
+   "avgRank": 3.506609195402299,
+   "score": 10.633357980386895
+  },
+  {
+   "name": "HY41",
+   "games": 3480,
+   "wins": 775,
+   "draws": 16,
+   "avgRank": 3.427729885057471,
+   "score": 8.865490030387615
+  },
+  {
+   "name": "normal",
+   "games": 3480,
+   "wins": 782,
+   "draws": 19,
+   "avgRank": 3.3485632183908045,
+   "score": 4.964668326178398
+  },
+  {
+   "name": "GLM",
+   "games": 3480,
+   "wins": 747,
+   "draws": 16,
+   "avgRank": 3.352442528735632,
+   "score": 4.67403761111973
+  },
+  {
+   "name": "ERNIE",
+   "games": 3480,
+   "wins": 653,
+   "draws": 11,
+   "avgRank": 3.3076149425287356,
+   "score": 1.7484158626842863
+  },
+  {
+   "name": "greedy",
+   "games": 3480,
+   "wins": 738,
+   "draws": 11,
+   "avgRank": 3.454885057471264,
+   "score": 0.0
+  },
+  {
+   "name": "MiMo",
+   "games": 3480,
+   "wins": 603,
+   "draws": 21,
+   "avgRank": 3.621551724137931,
+   "score": -42.89089375890841
+  },
+  {
+   "name": "Sage",
+   "games": 3480,
+   "wins": 613,
+   "draws": 18,
+   "avgRank": 3.6426724137931035,
+   "score": -43.48217502811584
+  },
+  {
+   "name": "SenseNova",
+   "games": 3480,
+   "wins": 463,
+   "draws": 11,
+   "avgRank": 3.645977011494253,
+   "score": -60.387423398735116
+  },
+  {
+   "name": "rookie",
+   "games": 3480,
+   "wins": 435,
+   "draws": 16,
+   "avgRank": 3.9163793103448277,
+   "score": -87.99976869869958
+  },
+  {
+   "name": "MiniMax",
+   "games": 3480,
+   "wins": 289,
+   "draws": 9,
+   "avgRank": 4.219396551724138,
+   "score": -147.69587297278107
+  },
+  {
+   "name": "Step",
+   "games": 3480,
+   "wins": 153,
+   "draws": 27,
+   "avgRank": 4.892528735632184,
+   "score": -285.3993136544655
+  }
+ ],
+ "2": [
+  {
+   "name": "elite",
+   "games": 1080,
+   "wins": 1037,
+   "draws": 28,
+   "avgRank": 1.026851851851852,
+   "score": 846.8915743964465
+  },
+  {
+   "name": "DeepSeek",
+   "games": 1080,
+   "wins": 956,
+   "draws": 34,
+   "avgRank": 1.099074074074074,
+   "score": 618.8333116634294
+  },
+  {
+   "name": "hard",
+   "games": 1080,
+   "wins": 936,
+   "draws": 3,
+   "avgRank": 1.1319444444444444,
+   "score": 541.9113281062453
+  },
+  {
+   "name": "Kimi",
+   "games": 1080,
+   "wins": 871,
+   "draws": 22,
+   "avgRank": 1.1833333333333333,
+   "score": 439.7067928006806
+  },
+  {
+   "name": "LongCat",
+   "games": 1080,
+   "wins": 574,
+   "draws": 8,
+   "avgRank": 1.4648148148148148,
+   "score": 94.48765530423728
+  },
+  {
+   "name": "Qwen",
+   "games": 1080,
+   "wins": 507,
+   "draws": 13,
+   "avgRank": 1.524537037037037,
+   "score": 42.1372090476802
+  },
+  {
+   "name": "Coze",
+   "games": 1080,
+   "wins": 498,
+   "draws": 20,
+   "avgRank": 1.5296296296296297,
+   "score": 37.77170092013578
+  },
+  {
+   "name": "ERNIE",
+   "games": 1080,
+   "wins": 505,
+   "draws": 6,
+   "avgRank": 1.5296296296296297,
+   "score": 37.77170092013578
+  },
+  {
+   "name": "Ling",
+   "games": 1080,
+   "wins": 483,
+   "draws": 20,
+   "avgRank": 1.5435185185185185,
+   "score": 25.915579132965853
+  },
+  {
+   "name": "HY41",
+   "games": 1080,
+   "wins": 484,
+   "draws": 10,
+   "avgRank": 1.5472222222222223,
+   "score": 22.76429245164877
+  },
+  {
+   "name": "normal",
+   "games": 1080,
+   "wins": 454,
+   "draws": 14,
+   "avgRank": 1.5731481481481482,
+   "score": 0.7834839172211604
+  },
+  {
+   "name": "greedy",
+   "games": 1080,
+   "wins": 457,
+   "draws": 6,
+   "avgRank": 1.5740740740740742,
+   "score": 0.0
+  },
+  {
+   "name": "GLM",
+   "games": 1080,
+   "wins": 447,
+   "draws": 10,
+   "avgRank": 1.5814814814814815,
+   "score": -6.266772235128708
+  },
+  {
+   "name": "MiMo",
+   "games": 1080,
+   "wins": 400,
+   "draws": 18,
+   "avgRank": 1.6212962962962962,
+   "score": -40.035303220883975
+  },
+  {
+   "name": "Sage",
+   "games": 1080,
+   "wins": 397,
+   "draws": 12,
+   "avgRank": 1.6268518518518518,
+   "score": -44.776182752323045
+  },
+  {
+   "name": "rookie",
+   "games": 1080,
+   "wins": 372,
+   "draws": 14,
+   "avgRank": 1.6490740740740741,
+   "score": -63.86816153629373
+  },
+  {
+   "name": "SenseNova",
+   "games": 1080,
+   "wins": 329,
+   "draws": 11,
+   "avgRank": 1.6902777777777778,
+   "score": -100.08262449569087
+  },
+  {
+   "name": "MiniMax",
+   "games": 1080,
+   "wins": 260,
+   "draws": 8,
+   "avgRank": 1.7555555555555555,
+   "score": -161.22156419079812
+  },
+  {
+   "name": "Step",
+   "games": 1080,
+   "wins": 151,
+   "draws": 27,
+   "avgRank": 1.8476851851851852,
+   "score": -263.35235635276484
+  }
+ ],
+ "4": [
+  {
+   "name": "elite",
+   "games": 480,
+   "wins": 340,
+   "draws": 2,
+   "avgRank": 1.4447916666666667,
+   "score": 309.525278743011
+  },
+  {
+   "name": "Kimi",
+   "games": 480,
+   "wins": 216,
+   "draws": 4,
+   "avgRank": 1.7520833333333334,
+   "score": 200.43653347377978
+  },
+  {
+   "name": "DeepSeek",
+   "games": 480,
+   "wins": 244,
+   "draws": 2,
+   "avgRank": 1.9489583333333333,
+   "score": 141.77959879041921
+  },
+  {
+   "name": "hard",
+   "games": 480,
+   "wins": 198,
+   "draws": 6,
+   "avgRank": 2.035416666666667,
+   "score": 120.92595791476627
+  },
+  {
+   "name": "LongCat",
+   "games": 480,
+   "wins": 141,
+   "draws": 0,
+   "avgRank": 2.245833333333333,
+   "score": 65.71110265946076
+  },
+  {
+   "name": "Ling",
+   "games": 480,
+   "wins": 115,
+   "draws": 6,
+   "avgRank": 2.2604166666666665,
+   "score": 63.051415373335544
+  },
+  {
+   "name": "Coze",
+   "games": 480,
+   "wins": 116,
+   "draws": 3,
+   "avgRank": 2.41875,
+   "score": 20.645501640303507
+  },
+  {
+   "name": "Qwen",
+   "games": 480,
+   "wins": 118,
+   "draws": 1,
+   "avgRank": 2.5083333333333333,
+   "score": 1.8039273655504373
+  },
+  {
+   "name": "GLM",
+   "games": 480,
+   "wins": 107,
+   "draws": 4,
+   "avgRank": 2.5,
+   "score": 0.32774553459017164
+  },
+  {
+   "name": "greedy",
+   "games": 480,
+   "wins": 117,
+   "draws": 2,
+   "avgRank": 2.509375,
+   "score": 0.0
+  },
+  {
+   "name": "HY41",
+   "games": 480,
+   "wins": 119,
+   "draws": 3,
+   "avgRank": 2.5104166666666665,
+   "score": -0.9569000494306804
+  },
+  {
+   "name": "normal",
+   "games": 480,
+   "wins": 115,
+   "draws": 2,
+   "avgRank": 2.544791666666667,
+   "score": -7.658082633739429
+  },
+  {
+   "name": "SenseNova",
+   "games": 480,
+   "wins": 52,
+   "draws": 0,
+   "avgRank": 2.7447916666666665,
+   "score": -58.04484767576968
+  },
+  {
+   "name": "Sage",
+   "games": 480,
+   "wins": 89,
+   "draws": 1,
+   "avgRank": 2.7708333333333335,
+   "score": -61.245431788792416
+  },
+  {
+   "name": "ERNIE",
+   "games": 480,
+   "wins": 31,
+   "draws": 0,
+   "avgRank": 2.7645833333333334,
+   "score": -65.08482449555915
+  },
+  {
+   "name": "MiMo",
+   "games": 480,
+   "wins": 81,
+   "draws": 3,
+   "avgRank": 2.7864583333333335,
+   "score": -67.31237705157598
+  },
+  {
+   "name": "rookie",
+   "games": 480,
+   "wins": 39,
+   "draws": 0,
+   "avgRank": 3.028125,
+   "score": -130.37154761840088
+  },
+  {
+   "name": "MiniMax",
+   "games": 480,
+   "wins": 20,
+   "draws": 1,
+   "avgRank": 3.128125,
+   "score": -159.59196787854094
+  },
+  {
+   "name": "Step",
+   "games": 480,
+   "wins": 2,
+   "draws": 0,
+   "avgRank": 3.597916666666667,
+   "score": -321.93792862298426
+  }
+ ],
+ "8": [
+  {
+   "name": "elite",
+   "games": 1920,
+   "wins": 1055,
+   "draws": 8,
+   "avgRank": 2.16796875,
+   "score": 309.3192167036645
+  },
+  {
+   "name": "Kimi",
+   "games": 1920,
+   "wins": 513,
+   "draws": 14,
+   "avgRank": 2.4703125,
+   "score": 262.42558264822566
+  },
+  {
+   "name": "hard",
+   "games": 1920,
+   "wins": 448,
+   "draws": 4,
+   "avgRank": 3.4893229166666666,
+   "score": 133.66822425083956
+  },
+  {
+   "name": "LongCat",
+   "games": 1920,
+   "wins": 418,
+   "draws": 10,
+   "avgRank": 3.6125,
+   "score": 121.07670885507886
+  },
+  {
+   "name": "Ling",
+   "games": 1920,
+   "wins": 244,
+   "draws": 2,
+   "avgRank": 3.840625,
+   "score": 96.05523999939177
+  },
+  {
+   "name": "DeepSeek",
+   "games": 1920,
+   "wins": 389,
+   "draws": 4,
+   "avgRank": 4.0828125,
+   "score": 69.77296532301824
+  },
+  {
+   "name": "ERNIE",
+   "games": 1920,
+   "wins": 117,
+   "draws": 5,
+   "avgRank": 4.443489583333333,
+   "score": 32.55837116347622
+  },
+  {
+   "name": "normal",
+   "games": 1920,
+   "wins": 213,
+   "draws": 3,
+   "avgRank": 4.548177083333333,
+   "score": 21.76860369505346
+  },
+  {
+   "name": "GLM",
+   "games": 1920,
+   "wins": 193,
+   "draws": 2,
+   "avgRank": 4.56171875,
+   "score": 19.96113953389773
+  },
+  {
+   "name": "HY41",
+   "games": 1920,
+   "wins": 172,
+   "draws": 3,
+   "avgRank": 4.71484375,
+   "score": 4.789077688944754
+  },
+  {
+   "name": "greedy",
+   "games": 1920,
+   "wins": 164,
+   "draws": 3,
+   "avgRank": 4.74921875,
+   "score": 0.0
+  },
+  {
+   "name": "Coze",
+   "games": 1920,
+   "wins": 112,
+   "draws": 1,
+   "avgRank": 4.805729166666667,
+   "score": -4.5638330848298345
+  },
+  {
+   "name": "Qwen",
+   "games": 1920,
+   "wins": 125,
+   "draws": 0,
+   "avgRank": 4.87109375,
+   "score": -12.041062472069955
+  },
+  {
+   "name": "MiMo",
+   "games": 1920,
+   "wins": 122,
+   "draws": 0,
+   "avgRank": 4.95546875,
+   "score": -21.325001004265268
+  },
+  {
+   "name": "SenseNova",
+   "games": 1920,
+   "wins": 82,
+   "draws": 0,
+   "avgRank": 4.971354166666667,
+   "score": -23.034798024744823
+  },
+  {
+   "name": "Sage",
+   "games": 1920,
+   "wins": 127,
+   "draws": 5,
+   "avgRank": 4.99453125,
+   "score": -24.424910543232073
+  },
+  {
+   "name": "rookie",
+   "games": 1920,
+   "wins": 24,
+   "draws": 2,
+   "avgRank": 5.413802083333334,
+   "score": -69.75959694140411
+  },
+  {
+   "name": "MiniMax",
+   "games": 1920,
+   "wins": 9,
+   "draws": 0,
+   "avgRank": 5.878125,
+   "score": -122.27408684900416
+  },
+  {
+   "name": "Step",
+   "games": 1920,
+   "wins": 0,
+   "draws": 0,
+   "avgRank": 6.92890625,
+   "score": -270.9076559876474
+  }
+ ]
+}

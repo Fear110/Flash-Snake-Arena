@@ -1,0 +1,148 @@
+{
+  "cn_alias": {
+    "DeepSeek": "DS-CC",
+    "Kimi": "Kimi-KC"
+  },
+  "entries": {
+    "SenseNova": {
+      "path": "bots/SenseNova.cpp",
+      "sha256": "40244886fdc7d959f5016cc031485310ebc178d63d4701c01d1df708e8ca68eb",
+      "official_exe_sha256": "ee9f0a66999b6c8e881a905838bbe323d144f34ea916ac636d82a087d09b788b"
+    },
+    "DS-DSH": {
+      "path": "bots/DS-DSH.cpp",
+      "sha256": "2c963dbe1a987cdd08f824ff11d431764ce983c4908c5d5d13e62f3bdcaf1cc1",
+      "official_exe_sha256": "41ce9089dd4d7e851811d59b66a718c96764b2845974ab7672acd49d20da8b86"
+    },
+    "Coze": {
+      "path": "bots/Coze.cpp",
+      "sha256": "7e734ac7641f8fd2f3d0455575b14f5b521d7fcdcedb73b5b20c0b30a8597447",
+      "official_exe_sha256": "01a9a2483d6cf10b63d892f0360e6417fd0fe3178d2bc8a937a82dd327adb4c2"
+    },
+    "Qwen": {
+      "path": "bots/Qwen.cpp",
+      "sha256": "36869a18197e3a03d1a82c22d391f25dc94b0fccd5d5373f8d5dd80ed5b6a949",
+      "official_exe_sha256": "ba74dd0017e5d7c5ef55190fd1ed4fcd4bce958fea3b44a1b52e8936aaaf41c0"
+    },
+    "GLM": {
+      "path": "bots/GLM.cpp",
+      "sha256": "7fa4595fd9ee61c4c17247d947a6c502e3fe3e4bde1871ebc8994cbef57aff81",
+      "official_exe_sha256": "3afaa119bd782010fd79db362e478859d8b2af56f4836804ef135abc1ca8cd8a"
+    },
+    "ERNIE": {
+      "path": "bots/ERNIE.cpp",
+      "sha256": "99056fa894d40e29f3547fda0edaf46cb7b67cf84b6a363fcb548b1bdbad81e5",
+      "official_exe_sha256": "01a3492b81b3a38429416f2efc2869a0c877fd86f8b7b83665b7a2475a652f69"
+    },
+    "MiniMax": {
+      "path": "bots/MiniMax.cpp",
+      "sha256": "417fa120d8ccd936cefd07693393d8dc47f357b3fe8ff236715ac7febc6b645e",
+      "official_exe_sha256": "9df37def06c6aa68001c8eed48258d4f74c8ff9c315ff3c92760d2504a33042a"
+    },
+    "HY41": {
+      "path": "bots/HY41.cpp",
+      "sha256": "6497229a6cb237775c5f03110c8a753ceb8742e5e4b049b46ad248fa2e49f402",
+      "official_exe_sha256": "a5b911a0ab925c33509ee850c7e138d5f99f5347476231b281458e73cc0e3100"
+    },
+    "Ling": {
+      "path": "bots/Ling.cpp",
+      "sha256": "34941c91d51e4adb7d3ae7c49e05ac876b2ef37936966f93cb09cb2080c28d14",
+      "official_exe_sha256": "9f54ce61a9d9bbed4635cfbffedb834bcc21fd77a7a3eb06799f88459c1fd12a"
+    },
+    "MiMo": {
+      "path": "bots/MiMo.cpp",
+      "sha256": "461fdc357a54f277e79f3a1f536704fbbcb60c746698e6d62a761b42a0ba0feb",
+      "official_exe_sha256": "df81651f7f8a1e8c5525ddd52edea46abd0ee39ae86b9de768771fd95acd42be"
+    },
+    "LongCat": {
+      "path": "bots/LongCat.cpp",
+      "sha256": "480fd47e5d31225ab04d630345fb156938c55a5d162dcc57ac476410b26819ae",
+      "official_exe_sha256": "b644b0f385bee76dfd8ede820e10dbaff535167b0225e2f8bac15fc0e3282b7d"
+    },
+    "Step": {
+      "path": "bots/Step.cpp",
+      "sha256": "2c10dca387dcf7a024e6e85932aca5d8620fba2c307278ffe9772466bc5fc049",
+      "official_exe_sha256": "edbcd69e162062ebc058e7f6d35116a534da099aed39ebdac21676c3f672cb71"
+    },
+    "Kimi-KC": {
+      "path": "bots/Kimi-KC.cpp",
+      "sha256": "39f10d18ee44ad031157847000f305efcb2f4dd7f071ab8c4bc9bd9035da3170",
+      "official_exe_sha256": "a2010d7e485e73b5d31ac19546bd460a4c5827b40771f38de3d50d111c985c71"
+    },
+    "DS-CC": {
+      "path": "bots/DS-CC.cpp",
+      "sha256": "7fc0e19596719434d3b9026fbfd9e98f99277b3a832957ed1bfa1b32d507f278",
+      "official_exe_sha256": "48c803ed3a309cc4521feb1f83cc78908989bb4aa8dc55097f2658704605e888"
+    },
+    "Sage": {
+      "path": "bots/Sage.cpp",
+      "sha256": "485258c7de67af11100a1fc3b8243a0d49cd6e1dbe08c095b03a823699428c5d",
+      "official_exe_sha256": "9f60b3cba8b8f56cf7059e159931278efe8a200f60da55c46072a057dd0059ed"
+    },
+    "Kimi-CC": {
+      "path": "bots/Kimi-CC.cpp",
+      "sha256": "def0184e121ab1a92a93b953c7e05a3f10f892908df0fa198fe5aef8cf8cd695",
+      "official_exe_sha256": "c944a1188a1aff410da0067f6a9807f6e178508d5f8891739888b090bcb6a225"
+    },
+    "Haiku": {
+      "path": "bots/Haiku.cpp",
+      "sha256": "03a8acbe1ee53dea1f378894f8ad1e5a6b7b841d2674acd2638728c85c42309f",
+      "official_exe_sha256": "6cc7da7813043fc1ec573321316c356f3ffde31dc65a8cfe98e8914b7735ffbe"
+    },
+    "Astra63": {
+      "path": "bots/Astra63.cpp",
+      "sha256": "399d16e0df117fbbdf8e3fd66b0c96db1d733638e82e716c6895bac6131b6dd7",
+      "official_exe_sha256": "abc1384b4675a13f48e1e077366453c094b20758d5542f1cc807671a9e5b5a9b"
+    },
+    "Sol62": {
+      "path": "bots/Sol62.cpp",
+      "sha256": "5892d3cf0a068d9ccc15958f74e3a44878125f431d72740fd4910020d64a41e8",
+      "official_exe_sha256": "800d36a510da2a737fd24af814f0e127723d7faf650ee9011aa1a647e16b71ff"
+    },
+    "Sol61": {
+      "path": "bots/Sol61.cpp",
+      "sha256": "98ec71dc290d6f6e3748cc1defc09f58ef5a6da1de1478bba157f2935154a900",
+      "official_exe_sha256": "205a3ba7281317783d2b808ce4498fc383d414f7aab10542e476efbc10f07703"
+    },
+    "Sol60": {
+      "path": "bots/Sol60.cpp",
+      "sha256": "5e22da665d795b311a5650cf0fbebb2d0d777017754a81fbdcef97ef794b926c",
+      "official_exe_sha256": "a0053bc8f5a469958e2de9316f2368ebf1bef87e107238aaac67a0466716b988"
+    },
+    "Terra61": {
+      "path": "bots/Terra61.cpp",
+      "sha256": "e3a930e22d239d8e8c4e2958ed8405db2928828dea07d7042d2db1d1aaba5227",
+      "official_exe_sha256": "ee81cd859b949bde6b749ea43be1f74651772eb636f491d7cc520970d29a9523"
+    },
+    "Gemini": {
+      "path": "bots/Gemini.cpp",
+      "sha256": "12336d7790b03efff81ceeafcd11187cee71a9f0e86e0bb33d165d88825efe50",
+      "official_exe_sha256": "f4a0d924e0887e57c55ae4f3bc0c8bd5fceaacbd52bf66aa7a9a3c660893aa3a"
+    },
+    "rookie": {
+      "path": "sparring/rookie.cpp",
+      "sha256": "af277cbc5bf705261d803020f0c46a7e1f0133c99d8bc2d73d2a5c0cf05c47d3",
+      "official_exe_sha256": "e6c40c765acb91529627d7ffd902425349561375852cd262e2f0579ee02b64e0"
+    },
+    "greedy": {
+      "path": "sparring/greedy.cpp",
+      "sha256": "f2af130410ceb1e20f0c2911c48dbffe11d11d1672756b1931a9281196f196b3",
+      "official_exe_sha256": "7e4fcc21abccb0dde7938367c4be1fc616cbd4a1608302a09c8656b2b20f7b7a"
+    },
+    "normal": {
+      "path": "sparring/normal.cpp",
+      "sha256": "48fdc474a02cfb34f97753b95b320c2aa435a9dc69ba9c55f4f5dc8aed11d785",
+      "official_exe_sha256": "92ee1b11a82349c808c493598cb01e7aa8505c4ddbc9a3a02bce0c13febcb99c"
+    },
+    "hard": {
+      "path": "sparring/hard.cpp",
+      "sha256": "7a11aee23780a7a848ee5f8ebe52a70a4575487596e2f10dde0dbb996d202029",
+      "official_exe_sha256": "95080c49ed053aca264cec9d92aaeb06ba4a78fd6b36f0adc19242eebf0e3df1"
+    },
+    "elite": {
+      "path": "sparring/elite.cpp",
+      "sha256": "b48786ab7d46811008302cdd6a8895cec81af8c891a994e6e25ffc52b1859acc",
+      "official_exe_sha256": "47659a1ffc2556aa28e09d7b6fc49bcd5709425f4a618ff7f65758b1813eca41"
+    }
+  }
+}

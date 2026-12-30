@@ -1,0 +1,98 @@
+﻿赛季,局号,人数,地图,回合,选手,选取,文件
+cn,65,2,风铃草原,68,elite / LongCat,同图同人数中位局,cn/65.json.gz
+cn,155,2,风铃草原,150,elite / Kimi,加收对照,cn/155.json.gz
+cn,481,2,风铃草原,79,DeepSeek / Kimi,加收对照,cn/481.json.gz
+cn,482,2,风铃草原,334,Kimi / DeepSeek,加收对照,cn/482.json.gz
+cn,1165,2,风铃草原,3,DeepSeek / Kimi,加收对照,cn/1165.json.gz
+cn,2875,2,风铃草原,126,Kimi / DeepSeek,加收对照,cn/2875.json.gz
+cn,3421,2,赤岩炼狱,293,LongCat / HY41,加收对照,cn/3421.json.gz
+cn,3425,2,赤岩炼狱,88,Step / HY41,同图同人数中位局,cn/3425.json.gz
+cn,4943,2,赤岩炼狱,380,Kimi / elite,加收对照,cn/4943.json.gz
+cn,4944,2,赤岩炼狱,220,elite / Kimi,加收对照,cn/4944.json.gz
+cn,6841,2,冰晶雪原,185,LongCat / HY41,加收对照,cn/6841.json.gz
+cn,7449,2,冰晶雪原,108,Sage / Qwen,同图同人数中位局,cn/7449.json.gz
+cn,10262,4,萌芽草原,400,rookie / Kimi / Coze / greedy,同图同人数中位局,cn/10262.json.gz
+cn,10553,4,萌芽草原,201,SenseNova / MiMo / Ling / MiniMax,加收对照,cn/10553.json.gz
+cn,10597,4,萌芽草原,161,Step / MiniMax / GLM / Qwen,加收对照,cn/10597.json.gz
+cn,10800,4,萌芽草原,223,GLM / MiniMax / MiMo / ERNIE,加收对照,cn/10800.json.gz
+cn,11021,4,双湖炼狱,255,Step / LongCat / MiMo / rookie,加收对照,cn/11021.json.gz
+cn,11105,4,双湖炼狱,389,Ling / rookie / ERNIE / Coze,同图同人数中位局,cn/11105.json.gz
+cn,11231,4,双湖炼狱,67,SenseNova / Coze / GLM / Sage,加收对照,cn/11231.json.gz
+cn,11781,4,四叶雪原,355,greedy / HY41 / Qwen / hard,加收对照,cn/11781.json.gz
+cn,12215,4,四叶雪原,382,Coze / Sage / greedy / MiniMax,同图同人数中位局,cn/12215.json.gz
+cn,12542,8,萌芽草原,400,SenseNova / Ling / hard / Qwen / Kimi / Step / DeepSeek / MiMo,同图同人数中位局,cn/12542.json.gz
+cn,13053,8,萌芽草原,400,GLM / Kimi / DeepSeek / LongCat / Coze / Sage / Ling / HY41,加收对照,cn/13053.json.gz
+cn,13054,8,萌芽草原,400,Kimi / DeepSeek / LongCat / Coze / Sage / Ling / HY41 / GLM,加收对照,cn/13054.json.gz
+cn,15017,8,双湖炼狱,376,SenseNova / MiniMax / greedy / elite / Qwen / normal / GLM / HY41,同图同人数中位局,cn/15017.json.gz
+cn,15618,8,四叶雪原,350,DeepSeek / MiMo / hard / Coze / HY41 / elite / LongCat / MiniMax,同图同人数中位局,cn/15618.json.gz
+global,1,2,风铃草原,62,Sol61 / DS-CC,加收对照,global/1.json.gz
+global,3,2,风铃草原,16,Astra63 / DS-CC,加收对照,global/3.json.gz
+global,11,2,风铃草原,6,Gemini / DS-CC,加收对照,global/11.json.gz
+global,13,2,风铃草原,158,DS-CC / Kimi-KC,加收对照,global/13.json.gz
+global,17,2,风铃草原,142,DS-CC / Haiku,加收对照,global/17.json.gz
+global,21,2,风铃草原,98,DS-CC / Kimi-CC,加收对照,global/21.json.gz
+global,27,2,风铃草原,30,DS-CC / elite,加收对照,global/27.json.gz
+global,43,2,风铃草原,102,DS-DSH / DS-CC,加收对照,global/43.json.gz
+global,145,2,风铃草原,126,DS-DSH / Astra63,加收案例,global/145.json.gz
+global,167,2,风铃草原,74,Terra61 / Haiku,同图同人数中位局,global/167.json.gz
+global,317,2,风铃草原,118,SenseNova / Gemini,加收案例,global/317.json.gz
+global,1131,2,风铃草原,43,MiniMax / Terra61,加收案例,global/1131.json.gz
+global,1392,2,风铃草原,114,DS-CC / DS-DSH,加收案例,global/1392.json.gz
+global,1688,2,风铃草原,266,Kimi-KC / Kimi-CC,加收案例,global/1688.json.gz
+global,1994,2,风铃草原,100,MiMo / Sol61,加收案例,global/1994.json.gz
+global,2133,2,风铃草原,6,Sol61 / greedy,加收案例,global/2133.json.gz
+global,2142,2,风铃草原,100,MiniMax / Terra61,加收案例,global/2142.json.gz
+global,2205,2,风铃草原,7,Step / Terra61,加收案例,global/2205.json.gz
+global,2278,2,冰晶雪原,117,SenseNova / Sol61,同图同人数中位局,global/2278.json.gz
+global,2761,2,冰晶雪原,400,Kimi-CC / Kimi-KC,加收案例,global/2761.json.gz
+global,2765,2,冰晶雪原,400,Kimi-CC / Haiku,加收案例,global/2765.json.gz
+global,3293,2,冰晶雪原,314,Kimi-CC / Kimi-KC,加收案例,global/3293.json.gz
+global,3294,2,冰晶雪原,400,Kimi-KC / Kimi-CC,加收案例,global/3294.json.gz
+global,3393,2,冰晶雪原,400,Ling / Astra63,加收案例,global/3393.json.gz
+global,3511,2,冰晶雪原,36,DS-DSH / DS-CC,加收案例,global/3511.json.gz
+global,4513,2,冰晶雪原,400,Kimi-CC / Kimi-KC,加收案例,global/4513.json.gz
+global,4559,2,赤岩炼狱,6,elite / Step,加收案例,global/4559.json.gz
+global,4568,2,赤岩炼狱,7,Step / Astra63,加收案例,global/4568.json.gz
+global,4656,2,赤岩炼狱,95,Kimi-CC / HY41,同图同人数中位局,global/4656.json.gz
+global,4876,2,赤岩炼狱,263,Kimi-KC / Kimi-CC,加收案例,global/4876.json.gz
+global,4915,2,赤岩炼狱,201,hard / MiniMax,加收案例,global/4915.json.gz
+global,5133,2,赤岩炼狱,109,DS-CC / DS-DSH,加收案例,global/5133.json.gz
+global,5198,2,赤岩炼狱,148,Sol61 / Ling,加收案例,global/5198.json.gz
+global,5204,2,赤岩炼狱,261,SenseNova / Sol62,加收案例,global/5204.json.gz
+global,5799,2,赤岩炼狱,299,Kimi-KC / Kimi-CC,加收案例,global/5799.json.gz
+global,5800,2,赤岩炼狱,400,Kimi-CC / Kimi-KC,加收案例,global/5800.json.gz
+global,6012,2,赤岩炼狱,175,DS-DSH / DS-CC,加收案例,global/6012.json.gz
+global,6040,2,赤岩炼狱,6,DS-CC / Step,加收案例,global/6040.json.gz
+global,6489,2,赤岩炼狱,181,Kimi-KC / Kimi-CC,加收案例,global/6489.json.gz
+global,6490,2,赤岩炼狱,147,Kimi-CC / Kimi-KC,加收案例,global/6490.json.gz
+global,6518,2,赤岩炼狱,97,MiniMax / hard,加收案例,global/6518.json.gz
+global,6793,2,赤岩炼狱,175,DS-CC / DS-DSH,加收案例,global/6793.json.gz
+global,6794,2,赤岩炼狱,147,DS-DSH / DS-CC,加收案例,global/6794.json.gz
+global,6806,4,萌芽草原,400,hard / Step / Terra61 / Sage,同图同人数中位局,global/6806.json.gz
+global,7087,4,萌芽草原,373,Haiku / MiMo / MiniMax / LongCat,加收案例,global/7087.json.gz
+global,7387,4,萌芽草原,400,Kimi-CC / elite / Kimi-KC / hard,加收案例,global/7387.json.gz
+global,7448,4,萌芽草原,350,Haiku / LongCat / DS-CC / hard,加收案例,global/7448.json.gz
+global,8811,4,萌芽草原,381,Coze / Ling / Sol60 / Kimi-CC,加收案例,global/8811.json.gz
+global,8821,4,四叶雪原,400,rookie / Step / greedy / Terra61,同图同人数中位局,global/8821.json.gz
+global,9468,4,四叶雪原,320,Sage / Sol61 / Kimi-CC / DS-DSH,加收案例,global/9468.json.gz
+global,10837,4,双湖炼狱,400,Sol61 / Gemini / DS-CC / Ling,同图同人数中位局,global/10837.json.gz
+global,10868,4,双湖炼狱,366,LongCat / Sol62 / DS-CC / elite,加收案例,global/10868.json.gz
+global,12853,8,萌芽草原,400,Terra61 / Astra63 / hard / Gemini / Coze / Sol60 / ERNIE / Step,同图同人数中位局,global/12853.json.gz
+global,13487,8,萌芽草原,390,Haiku / Kimi-CC / Sol60 / LongCat / Sage / Ling / HY41 / Coze,加收案例,global/13487.json.gz
+global,13684,8,萌芽草原,385,MiMo / GLM / LongCat / MiniMax / HY41 / Kimi-CC / DS-CC / Gemini,加收案例,global/13684.json.gz
+global,13995,8,萌芽草原,285,Sol60 / Astra63 / Qwen / Kimi-CC / Kimi-KC / SenseNova / HY41 / DS-CC,加收案例,global/13995.json.gz
+global,14979,8,四叶雪原,400,GLM / Terra61 / Gemini / normal / Kimi-CC / elite / rookie / Coze,加收案例,global/14979.json.gz
+global,15077,8,四叶雪原,376,ERNIE / DS-CC / Gemini / Kimi-KC / HY41 / SenseNova / Haiku / Astra63,同图同人数中位局,global/15077.json.gz
+global,16233,8,四叶雪原,400,Kimi-CC / DS-CC / elite / Astra63 / SenseNova / Sol60 / Haiku / Sol62,加收案例,global/16233.json.gz
+global,16480,8,四叶雪原,400,rookie / Step / SenseNova / Coze / Sol62 / Haiku / hard / DS-DSH,加收案例,global/16480.json.gz
+global,16708,8,四叶雪原,400,Step / Ling / Sol60 / MiniMax / Kimi-CC / Astra63 / Haiku / Sage,加收案例,global/16708.json.gz
+global,16753,8,四叶雪原,400,Gemini / Ling / HY41 / Kimi-CC / Kimi-KC / Step / Sol62 / DS-DSH,加收案例,global/16753.json.gz
+global,16885,8,双湖炼狱,400,Step / DS-DSH / rookie / Haiku / Kimi-CC / Kimi-KC / Qwen / ERNIE,同图同人数中位局,global/16885.json.gz
+global,17022,8,双湖炼狱,400,GLM / elite / Kimi-CC / hard / Astra63 / DS-CC / Sol60 / MiMo,加收案例,global/17022.json.gz
+global,17139,8,双湖炼狱,300,Kimi-KC / rookie / ERNIE / DS-CC / MiMo / Sol61 / Haiku / GLM,加收案例,global/17139.json.gz
+global,17595,8,双湖炼狱,400,LongCat / Sol61 / hard / Astra63 / MiMo / Qwen / SenseNova / DS-DSH,加收案例,global/17595.json.gz
+global,18125,8,双湖炼狱,368,LongCat / normal / hard / HY41 / Sage / Kimi-CC / DS-CC / Coze,加收案例,global/18125.json.gz
+global,18500,8,双湖炼狱,400,Ling / Step / rookie / Sol61 / DS-CC / Sol60 / Kimi-CC / Astra63,加收案例,global/18500.json.gz
+global,18679,8,双湖炼狱,400,GLM / DS-DSH / Haiku / Kimi-CC / HY41 / MiniMax / DS-CC / elite,加收案例,global/18679.json.gz
+global,18726,8,双湖炼狱,400,Haiku / ERNIE / Sol62 / Qwen / SenseNova / Step / normal / DS-DSH,加收案例,global/18726.json.gz
+global,18893,8,双湖炼狱,400,Astra63 / MiniMax / Terra61 / Gemini / DS-DSH / LongCat / Sol61 / Sol62,加收案例,global/18893.json.gz

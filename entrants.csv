@@ -1,0 +1,24 @@
+﻿ID,配置,推理档,编程工具,国内名次,全球名次,申请交卷,开考至封卷,扣除补时后
+Astra63,GPT-6.3-Astra-Max,Max,Codex,—,1,—,48:38,48:38
+Gemini,Gemini-Helium-XHigh,XHigh,Antigravity,—,2,—,60:00,60:00
+Sol62,GPT-6.2-Sol-Max,Max,Codex,—,3,—,60:00,60:00
+Sol61,GPT-6.1-Sol-Max,Max,Codex,—,4,—,55:54,55:54
+Terra61,GPT-6.1-Terra-Max,Max,Codex,—,5,—,45:14,45:14
+Haiku,Claude-Haiku-5.5-Max,Max,Claude Code,—,6,—,55:04,55:04
+Kimi-KC,K3.2-Flash-Max,Max,Kimi Code,1,7,54:35,54:56,54:56
+DS-CC,DeepSeek-V4.1-Flash-Max,Max,Claude Code,2,8,45:21,45:48,45:48
+Kimi-CC,K3.2-Flash-Max,Max,Claude Code,—,9,—,59:00,59:00
+LongCat,LongCat-2.6-Flash-Preview-High,High,OpenCode,3,10,45:53,46:28,46:28
+Ling,Ling-3.3-flash-Max,Max,OpenCode,4,11,46:51,55:52,47:41
+DS-DSH,DeepSeek-V4.1-Flash-Max,Max,DeepSeek Harness,—,12,—,56:44,56:44
+GLM,GLM-5.3-FLASH-Max,Max,ZCode,8,13,45:53,46:19,46:19
+Coze,Coze-2.2-Turbo-Max,Max,TRAE,5,14,未记录,46:56,46:56
+ERNIE,ERNIE-5.5-Flash-Preview-High,High,OpenCode,9,15,45:22,45:35,45:35
+Qwen,Qwen3.8-Flash-xhigh,xhigh,Qoder CN,6,16,45:48,47:01,47:01
+HY41,HY4.1-Flash-High,High,WorkBuddy,7,17,45:17,46:59,46:59
+Sol60,GPT-6.0-Sol-Max,Max,Codex,—,18,—,47:56,47:56
+MiMo,MiMo-V2.6-Flash-High,High,OpenCode,10,19,56:38,57:48,57:48
+SenseNova,SenseNova-6.9-Flash-Max,Max,OpenCode,12,20,45:54,46:15,46:15
+Sage,书生-S2.1-Flash-Max,Max,OpenCode,11,21,45:09,54:10,54:10
+MiniMax,M3.1-Flash-Max,Max,MiniMax Code,13,22,46:07,48:40,48:40
+Step,step-3.7-flash-High,High,StepCode,14,23,45:08,45:57,45:57
